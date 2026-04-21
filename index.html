@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/icon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/icon-16.png">
+
+    <title>PN Start Page Redirects</title>
+     <!-- Vendor CSS -->
+    <link rel="stylesheet" href="/assets/css/vendor/bootstrap.css">
+    <link rel="stylesheet" href="/assets/css/vendor/bootstrap-icons.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <!-- Vendor JS -->
+    <script defer="" src="/assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <!-- JS -->
+    <script defer="" src="/assets/js/main.js"></script>
+</head>
+<body class="">
+
+    <div class="container">
+
+        <div class="row flex-row-reverse pb-3 mb-5">
+            <div class="col-md-4 text-md-end mb-4">
+                <nav>
+                    <div class="btn-group">
+                        <a target="_blank" href="https://startpage.philipnewborough.co.uk/start/redirects" class="btn btn-outline-primary nav-settings"><i class="bi bi-house-fill"></i><span class="visually-hidden"> Home</span></a>
+                        <button id="btn-settings" class="btn btn-outline-primary nav-settings"><i class="bi bi-gear-fill"></i><span class="visually-hidden"> Settings</span></button>
+                        <button id="btn-close" class="btn btn-outline-primary"><i class="bi bi-x-circle-fill"></i> <span class="visually-hidden"> Close</span></button>
+                    </div>
+                </nav>
+            </div>
+            <div class="col-md-8">
+                <h1 class="h3"><i class="bi bi-arrow-left-right"></i> PN Start Page Redirects</h1>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="col-md-12">
+
+                <div id="redirectform">
+                    <form id="form-redirect">
+                        <h2 class="h5 mb-4">Create a new redirect</h2>
+                        
+                        <div class="mb-3">
+                            <label for="url">Search phrase:</label>
+                            <input type="text" class="form-control" id="phrase" required>
+                        </div>
+            
+                        <div class="mb-3">
+                            <label for="url">Redirects to URL:</label>
+                            <input type="text" class="form-control" id="url" required>
+                        </div>
+            
+                        <button type="submit" id="btn-save-bookmark" class="btn btn-primary"><i class="bi bi-floppy"></i> Save Redirect</button>
+                    </form>
+                </div>
+
+                <div id="settings" class="d-none">
+                    <h2 class="h5">Set the API Key</h2>
+                    <p class="mb-4">See <a target="_blank" href="https://auth.philipnewborough.co.uk/admin/apikeys">API Keys <i class="bi bi-box-arrow-up-right"></i></a> to get a key.</p>
+
+                    <div class="mb-3">
+                        <label for="user_uuid" class="form-label">User UUID</label>
+                        <input type="text" class="form-control" id="user_uuid" value="">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="apikey" class="form-label">API Key</label>
+                        <input type="text" class="form-control" id="apikey" value="">
+                    </div>
+        
+                    <button id="btn-save-apikey" class="btn btn-primary"><i class="bi bi-floppy"></i> Save</button>
+                </div>
+            </div> <!-- .col-md-12 -->
+        </div> <!-- .row -->
+
+    </div> <!-- .container -->
+
+    <div id="toast-container" class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+
+</body>
+</html>
