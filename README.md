@@ -1,6 +1,6 @@
-# PN Start Page Redirects
+# corenominal Start Redirects
 
-A browser extension (Manifest V3) for quickly creating redirect entries in the [PN Start Page](https://startpage.philipnewborough.co.uk/start/redirects) service.
+A browser extension (Manifest V3) for quickly creating redirect entries in the [corenominal Start](https://corenominal.com/admin/startpage/redirects) service.
 
 ## How it works
 
@@ -8,13 +8,13 @@ When the extension icon is clicked, it captures the URL of the current tab and o
 
 - Enter a **search phrase** to trigger the redirect.
 - Confirm or edit the **destination URL** (pre-filled with the current tab's URL).
-- Save the redirect to the PN Start Page API.
+- Save the redirect to the corenominal Start API.
 
-Saved redirects are stored remotely via the API and can be managed at `https://startpage.philipnewborough.co.uk/start/redirects`.
+Saved redirects are stored remotely via the API and can be managed at `https://corenominal.com/admin/startpage/redirects`.
 
 ## Authentication
 
-On first use the extension prompts for a **User UUID** and **API Key**, which are stored in local browser storage and sent with every API request. Keys can be obtained from `https://auth.philipnewborough.co.uk/admin/apikeys`.
+On first use the extension prompts for a **User UUID** and **API Key**, which are stored in local browser storage and sent with every API request. Keys can be obtained from `https://corenominal.com/admin/auth/apikeys`.
 
 ## Tech stack
 
