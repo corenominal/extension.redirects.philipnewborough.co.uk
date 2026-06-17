@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', function(){
             btn.innerHTML = spinner + ' Saving ...';
 
             // Post the redirect
-            fetch('https://startpage.philipnewborough.co.uk/api/redirects', {
+            fetch('https://corenominal.com/api/startpage/redirects', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
