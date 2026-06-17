@@ -1,11 +1,11 @@
 {
-    "name": "PN Start Redirects",
-    "version": "1.0.3",
+    "name": "corenominal Start Redirects",
+    "version": "1.0.4",
     "description": "Extension for creating redirects",
     "manifest_version": 3,
     "action":{
         "default_area": "navbar",
-        "default_title": "PN Start Redirects"
+        "default_title": "corenominal Start Redirects"
     },
     "permissions": [
         "storage",
@@ -19,7 +19,7 @@
     },
     "browser_specific_settings": {
         "gecko": {
-          "id": "pn-redirects@philipnewborough.co.uk"
+          "id": "pn-redirects@corenominal.com"
         }
     },
     "background": {
